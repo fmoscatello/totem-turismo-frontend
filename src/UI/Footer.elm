@@ -1,0 +1,71 @@
+module UI.Footer exposing (footer)
+
+import Html exposing (Html, a, div, h4, text)
+import Html.Attributes exposing (class, href, title)
+import List exposing (map)
+import UI.Common exposing (logo)
+
+
+footer : Html ()
+footer =
+    Html.footer [] [ footerTop, footerBottom ]
+
+
+footerTop : Html ()
+footerTop =
+    div [ class "footer-top" ] <|
+        div [] [ logo [] ]
+            :: map footerColumnToHtml footerColumns
+
+
+footerBottom : Html ()
+footerBottom =
+    div [ class "footer-bottom" ] [ text "© 2026 Totem Viajes y Turismo · Todos los derechos reservados." ]
+
+
+footerColumns : List FooterColumn
+footerColumns =
+    [ FooterColumn "EXPLORÁ"
+        [ FooterColumnItem "Destinos" "#"
+        , FooterColumnItem "Paquetes" "#"
+        , FooterColumnItem "Ofertas" "#"
+        ]
+    , FooterColumn "TOTEM"
+        [ FooterColumnItem "Nosotros" "#"
+        , FooterColumnItem "Servicios" "#"
+        , FooterColumnItem "Contacto" "#"
+        ]
+    , FooterColumn "CONTACTO"
+        [ FooterColumnItem "WhatsApp" "#"
+        , FooterColumnItem "Instagram" "#"
+        , FooterColumnItem "Email" "#"
+        ]
+    ]
+
+
+
+{- FooterColumnItem Title Link -}
+
+
+type FooterColumnItem
+    = FooterColumnItem String String
+
+
+
+{- FooterColumn Title Links -}
+
+
+type FooterColumn
+    = FooterColumn String (List FooterColumnItem)
+
+
+footerColumnItemToHtml : FooterColumnItem -> Html ()
+footerColumnItemToHtml (FooterColumnItem title link) =
+    a [ href link ] [ text title ]
+
+
+footerColumnToHtml : FooterColumn -> Html ()
+footerColumnToHtml (FooterColumn title links) =
+    div [ class "footer-column" ] <|
+        h4 [] [ text title ]
+            :: map footerColumnItemtoHtml links

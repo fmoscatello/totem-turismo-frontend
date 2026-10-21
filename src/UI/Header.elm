@@ -1,13 +1,13 @@
 module UI.Header exposing (header)
 
-import Html exposing (Html, a, div, nav, span, text)
+import Html exposing (Html, a, nav, text)
 import Html.Attributes exposing (class, href)
 import List exposing (map)
 import String exposing (toUpper)
 import UI.Common exposing (logo)
 
 
-header : Html ()
+header : Html msg
 header =
     Html.header []
         [ logo [ href "#" ]
@@ -15,7 +15,7 @@ header =
         ]
 
 
-menu : Html ()
+menu : Html msg
 menu =
     nav [] <| map toHtml items
 
@@ -40,6 +40,6 @@ type MenuItem
     = MenuItem String String String
 
 
-toHtml : MenuItem -> Html ()
+toHtml : MenuItem -> Html msg
 toHtml (MenuItem label link clase) =
     a [ href link, class clase ] [ text <| toUpper label ]

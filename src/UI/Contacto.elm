@@ -5,7 +5,7 @@ import Html.Attributes exposing (class)
 import UI.Common exposing (simpleNavButton)
 
 
-cta : Html ()
+cta : Html msg
 cta =
     section [ class "cta" ]
         [ div []

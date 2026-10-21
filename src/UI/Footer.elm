@@ -6,19 +6,19 @@ import List exposing (map)
 import UI.Common exposing (logo)
 
 
-footer : Html ()
+footer : Html msg
 footer =
     Html.footer [] [ footerTop, footerBottom ]
 
 
-footerTop : Html ()
+footerTop : Html msg
 footerTop =
     div [ class "footer-top" ] <|
         div [] [ logo [] ]
             :: map footerColumnToHtml footerColumns
 
 
-footerBottom : Html ()
+footerBottom : Html msg
 footerBottom =
     div [ class "footer-bottom" ] [ text "© 2026 Totem Viajes y Turismo · Todos los derechos reservados." ]
 

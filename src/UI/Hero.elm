@@ -5,7 +5,7 @@ import Html.Attributes exposing (class, href)
 import UI.Common exposing (imagen, lineBreak)
 
 
-hero : Html ()
+hero : Html msg
 hero =
     section [ class "hero" ]
         [ div [ class "shape-purple" ] []
@@ -16,7 +16,7 @@ hero =
         ]
 
 
-heroContent : Html ()
+heroContent : Html msg
 heroContent =
     div [ class "hero-content" ]
         [ div [ class "eyebrow" ] [ text "VIAJES QUE DEJAN HUELLA" ]
@@ -32,7 +32,7 @@ heroContent =
         ]
 
 
-heroImage : Html ()
+heroImage : Html msg
 heroImage =
     div [ class "hero-image-wrapper" ]
         [ imagen heroImageUrl "Destino de viaje" [ class "hero-image" ]

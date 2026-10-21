@@ -5,7 +5,7 @@ import Html.Attributes exposing (class)
 import List exposing (map)
 
 
-beneficios : Html ()
+beneficios : Html msg
 beneficios =
     section [] <| map toHtml listaBeneficios
 
@@ -29,7 +29,7 @@ type Beneficio
     = Beneficio String String String
 
 
-toHtml : Beneficio -> Html ()
+toHtml : Beneficio -> Html msg
 toHtml (Beneficio icon titulo desc) =
     div [ class "benefit" ]
         [ div [ class "benefit-icon" ] [ text icon ]

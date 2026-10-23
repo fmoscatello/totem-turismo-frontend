@@ -59,13 +59,13 @@ type FooterColumn
     = FooterColumn String (List FooterColumnItem)
 
 
-footerColumnItemToHtml : FooterColumnItem -> Html ()
+footerColumnItemToHtml : FooterColumnItem -> Html msg
 footerColumnItemToHtml (FooterColumnItem title link) =
     a [ href link ] [ text title ]
 
 
-footerColumnToHtml : FooterColumn -> Html ()
+footerColumnToHtml : FooterColumn -> Html msg
 footerColumnToHtml (FooterColumn title links) =
     div [ class "footer-column" ] <|
         h4 [] [ text title ]
-            :: map footerColumnItemtoHtml links
+            :: map footerColumnItemToHtml links

@@ -1,5 +1,6 @@
 module Main exposing (..)
 
+import Browser
 import Html exposing (Html, div)
 import UI.Beneficios exposing (beneficios)
 import UI.Contacto exposing (cta)
@@ -8,6 +9,15 @@ import UI.Footer exposing (footer)
 import UI.Header exposing (header)
 import UI.Hero exposing (hero)
 import UI.Oferta
+
+
+main : Program () Model Msg
+main =
+    Browser.sandbox { init = init, view = view, update = update }
+
+
+type Msg
+    = Nothing
 
 
 type alias Model =
@@ -23,7 +33,12 @@ init =
     }
 
 
-view : Model -> Html msg
+update : Msg -> Model -> Model
+update _ model =
+    model
+
+
+view : Model -> Html Msg
 view model =
     div []
         [ header

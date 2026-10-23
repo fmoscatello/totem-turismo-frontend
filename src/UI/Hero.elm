@@ -3,6 +3,7 @@ module UI.Hero exposing (hero)
 import Html exposing (Html, a, div, h1, p, section, span, text)
 import Html.Attributes exposing (class, href)
 import UI.Common exposing (imagen, lineBreak)
+import UI.Destino exposing (destinosId)
 
 
 hero : Html msg
@@ -28,7 +29,7 @@ heroContent =
             , span [ class "rojo" ] [ text "VIVí" ]
             ]
         , p [ class "hero-description" ] [ text "Descubrí destinos increíbles, viví nuevas experiencias y dejá que nosotros nos ocupemos del resto." ]
-        , a [ href "#destinos", class "btn-primary" ] [ text "EXPLORAR DESTINOS →" ]
+        , a [ href destinosId, class "btn-primary" ] [ text "EXPLORAR DESTINOS →" ]
         ]
 
 

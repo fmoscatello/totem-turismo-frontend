@@ -5,6 +5,7 @@ import Html.Attributes exposing (class, href)
 import List exposing (map)
 import String exposing (toUpper)
 import UI.Common exposing (logo)
+import UI.Destino exposing (destinosId)
 
 
 header : Html msg
@@ -23,7 +24,7 @@ menu =
 items : List MenuItem
 items =
     [ MenuItem "INICIO" "#" ""
-    , MenuItem "DESTINOS" "#destinos" ""
+    , MenuItem "DESTINOS" destinosId ""
     , MenuItem "PAQUETES" "#ofertas" ""
     , MenuItem "SERVICIOS" "#" ""
     , MenuItem "NOSOTROS" "#" ""

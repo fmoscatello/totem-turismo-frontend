@@ -15,7 +15,7 @@ logo attrs =
         ]
 
 
-lineBreak : Html ()
+lineBreak : Html msg
 lineBreak =
     br [] []
 

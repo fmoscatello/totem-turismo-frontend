@@ -24,7 +24,7 @@ heroContent =
         , h1 []
             [ span [ class "violeta" ] [ text "VIAJÁ" ]
             , lineBreak
-            , span [ class "aranja" ] [ text "EXPLORÁ" ]
+            , span [ class "naranja" ] [ text "EXPLORÁ" ]
             , lineBreak
             , span [ class "rojo" ] [ text "VIVí" ]
             ]

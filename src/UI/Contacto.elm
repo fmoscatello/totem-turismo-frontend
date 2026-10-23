@@ -12,5 +12,5 @@ cta =
             [ h2 [] [ text "TU PRÓXIMA AVENTURA EMPIEZA ACÁ." ]
             , p [] [ text "Contanos qué destino tenés en mente y nosotros te ayudamos a hacerlo realidad. " ]
             ]
-        , simpleNavButton "HABLÁ CON NOSOTROS →" "#" []
+        , simpleNavButton "HABLÁ CON NOSOTROS →" "#" [ class "btn-primary" ]
         ]

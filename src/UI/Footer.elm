@@ -11,6 +11,10 @@ footer =
     Html.footer [] [ footerTop, footerBottom ]
 
 
+
+-- TODO Ver logo, original solo tiene texto
+
+
 footerTop : Html msg
 footerTop =
     div [ class "footer-top" ] <|

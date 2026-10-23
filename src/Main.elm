@@ -1,7 +1,8 @@
 module Main exposing (..)
 
 import Browser
-import Html exposing (Html, div)
+import Html exposing (Html, div, node)
+import Html.Attributes exposing (href, rel)
 import UI.Beneficios exposing (beneficios)
 import UI.Contacto exposing (cta)
 import UI.Destino
@@ -38,10 +39,16 @@ update _ model =
     model
 
 
+cssLink : String -> Html msg
+cssLink path =
+    node "link" [ rel "stylesheet", href path ] []
+
+
 view : Model -> Html Msg
 view model =
     div []
-        [ header
+        [ cssLink "./styles.css"
+        , header
         , hero
         , beneficios
         , UI.Destino.view model.destinos

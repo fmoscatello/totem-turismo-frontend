@@ -4,7 +4,7 @@ import Html exposing (Html, a, article, div, h2, h3, p, section, small, span, te
 import Html.Attributes exposing (class, href, id)
 import List exposing (map)
 import Models.Oferta exposing (Oferta, ofertas)
-import String exposing (join)
+import String exposing (join, toUpper)
 import Types.Async exposing (Async, matchAsync, return)
 import UI.Common exposing (imagen)
 
@@ -28,7 +28,7 @@ ofertasId =
 
 ofertasHeader : Html msg
 ofertasHeader =
-    div [ class "offers-headings" ]
+    div [ class "offers-heading" ]
         [ small [] [ text "PARA TU PRÓXIMA AVENTURA" ]
         , h2 [] [ text "OFERTAS DESTACADAS" ]
         ]
@@ -48,18 +48,15 @@ showOferta oferta =
             ]
         , div [ class "offer-body" ]
             [ small []
-                [ text oferta.duracion
-                , h3 [] [ text oferta.nombre ]
+                [ text <| toUpper oferta.duracion
+                , h3 [] [ text <| toUpper oferta.nombre ]
                 , p []
-                    [ text <| join "-" oferta.tags
+                    [ text <| join " · " oferta.tags
                     , div [ class "offer-bottom" ]
                         [ div [ class "price" ]
                             [ text oferta.precio
                             , span []
-                                [ text "POR PERSONA"
-                                , text " - "
-                                , text oferta.base
-                                ]
+                                [ text <| toUpper oferta.base ]
                             ]
                         , a [ class "offer-btn", href oferta.link ] [ text "->" ]
                         ]

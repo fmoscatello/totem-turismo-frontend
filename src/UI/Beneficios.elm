@@ -7,7 +7,7 @@ import List exposing (map)
 
 beneficios : Html msg
 beneficios =
-    section [] <| map toHtml listaBeneficios
+    section [ class "benefits" ] <| map toHtml listaBeneficios
 
 
 listaBeneficios : List Beneficio

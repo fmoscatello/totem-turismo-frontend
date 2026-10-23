@@ -4,6 +4,7 @@ import Html exposing (Html, a, div, h2, h3, p, section, small, span, text)
 import Html.Attributes exposing (class, href, id)
 import List exposing (map)
 import Models.Destino exposing (Destino, destinos)
+import String exposing (toUpper)
 import Types.Async exposing (Async(..), matchAsync, return)
 import UI.Common exposing (imagen)
 
@@ -36,7 +37,7 @@ destinosHeader =
 
 destinosGrid : List Destino -> Html msg
 destinosGrid destinos =
-    div [ class "destinos-grid" ] <| map showDestino destinos
+    div [ class "destination-grid" ] <| map showDestino destinos
 
 
 showDestino : Destino -> Html msg
@@ -44,8 +45,8 @@ showDestino viaje =
     a [ class "destination", href viaje.link ]
         [ imagen viaje.imagen viaje.ciudad []
         , div [ class "destination-info" ]
-            [ span [ class "destination-tag" ] [ text viaje.tag ]
-            , h3 [] [ text viaje.ciudad ]
+            [ span [ class "destination-tag" ] [ text <| toUpper viaje.tag ]
+            , h3 [] [ text <| toUpper viaje.ciudad ]
             , p [] [ text viaje.pais ]
             ]
         ]

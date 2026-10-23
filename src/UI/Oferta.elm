@@ -1,4 +1,4 @@
-module UI.Oferta exposing (..)
+module UI.Oferta exposing (Model, ofertasId, view)
 
 import Html exposing (Html, a, article, div, h2, h3, p, section, small, span, text)
 import Html.Attributes exposing (class, href, id)

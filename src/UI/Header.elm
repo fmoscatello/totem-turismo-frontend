@@ -6,6 +6,7 @@ import List exposing (map)
 import String exposing (toUpper)
 import UI.Common exposing (logo)
 import UI.Destino exposing (destinosId)
+import UI.Oferta exposing (ofertasId)
 
 
 header : Html msg
@@ -25,7 +26,7 @@ items : List MenuItem
 items =
     [ MenuItem "INICIO" "#" ""
     , MenuItem "DESTINOS" destinosId ""
-    , MenuItem "PAQUETES" "#ofertas" ""
+    , MenuItem "PAQUETES" ofertasId ""
     , MenuItem "SERVICIOS" "#" ""
     , MenuItem "NOSOTROS" "#" ""
     , MenuItem "CONTACTO" "#" ""

@@ -1,4 +1,4 @@
-module Types.Async exposing (Async(..), matchAsync)
+module Types.Async exposing (Async, matchAsync, return, throw)
 
 
 type Async a e
@@ -18,3 +18,13 @@ matchAsync onLoading onData onError async =
 
         Error e ->
             onError e
+
+
+return : a -> Async a e
+return data =
+    Data data
+
+
+throw : e -> Async a e
+throw err =
+    Error err

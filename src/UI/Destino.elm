@@ -1,16 +1,21 @@
-module UI.Destino exposing (Model, destinosId, view)
+module UI.Destino exposing (Model, destinosId, init, view)
 
 import Html exposing (Html, a, div, h2, h3, p, section, small, span, text)
 import Html.Attributes exposing (class, href, id)
 import List exposing (map)
-import Models.Destino exposing (Destino)
-import Types.Async exposing (Async(..), matchAsync)
+import Models.Destino exposing (Destino, destinos)
+import Types.Async exposing (Async(..), matchAsync, return)
 import UI.Common exposing (imagen)
 
 
 type alias Model =
     { destinos : Async (List Destino) String
     }
+
+
+init : Model
+init =
+    { destinos = return destinos }
 
 
 destinosId : String

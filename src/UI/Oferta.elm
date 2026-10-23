@@ -1,16 +1,23 @@
-module UI.Oferta exposing (Model, ofertasId, view)
+module UI.Oferta exposing (Model, init, ofertasId, view)
 
 import Html exposing (Html, a, article, div, h2, h3, p, section, small, span, text)
 import Html.Attributes exposing (class, href, id)
 import List exposing (map)
-import Models.Oferta exposing (Oferta)
+import Models.Oferta exposing (Oferta, ofertas)
 import String exposing (join)
-import Types.Async exposing (Async, matchAsync)
+import Types.Async exposing (Async, matchAsync, return)
 import UI.Common exposing (imagen)
 
 
 type alias Model =
     { ofertas : Async (List Oferta) String
+    }
+
+
+init : Model
+init =
+    { ofertas =
+        return ofertas
     }
 
 

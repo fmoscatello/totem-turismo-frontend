@@ -16,6 +16,13 @@ type alias Model =
     }
 
 
+init : Model
+init =
+    { destinos = UI.Destino.init
+    , ofertas = UI.Oferta.init
+    }
+
+
 view : Model -> Html msg
 view model =
     div []

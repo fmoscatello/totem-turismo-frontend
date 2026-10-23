@@ -1,4 +1,4 @@
-module UI.Destino exposing (..)
+module UI.Destino exposing (destinosId, view)
 
 import Html exposing (Html, a, div, h2, h3, p, section, small, span, text)
 import Html.Attributes exposing (class, href, id)

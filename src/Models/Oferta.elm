@@ -14,7 +14,33 @@ type alias Oferta =
 
 ofertas : List Oferta
 ofertas =
-    [ norteArgentino, buenosAires, villaDeMerlo ]
+    -- [ norteArgentino, buenosAires, villaDeMerlo ]
+    [ bombasYBombinhas, torres, canasvieiras, camboriu, laguna ]
+
+
+bombasYBombinhas : Oferta
+bombasYBombinhas =
+    { imagen = "assets/img/bombas-bonbinhas.jpg", nombre = "Bombas Y Bombinhas ", duracion = "7 noches de alojamiento con desayuno", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 627 ", base = "Asistencia medica incluida", link = "#" }
+
+
+torres : Oferta
+torres =
+    { imagen = "assets/img/torres.jpg", nombre = "Torres ", duracion = "7 noches de alojamiento con media pensión", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 590 ", base = "Asistencia medica incluida", link = "#" }
+
+
+canasvieiras : Oferta
+canasvieiras =
+    { imagen = "assets/img/canasvieiras.jpeg", nombre = "Canasvieiras ", duracion = "7 noches de alojamiento con desayuno", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 497 ", base = "Asistencia medica incluida", link = "#" }
+
+
+camboriu : Oferta
+camboriu =
+    { imagen = "assets/img/camboriu.jpg", nombre = "Camboriu ", duracion = "7 noches de alojamiento con desayuno", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 560 ", base = "Asistencia medica incluida", link = "#" }
+
+
+laguna : Oferta
+laguna =
+    { imagen = "assets/img/laguna.jpg", nombre = "Laguna ", duracion = "7 noches de alojamiento con media pensión", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 510 ", base = "Asistencia medica incluida", link = "#" }
 
 
 norteArgentino : Oferta

@@ -22,11 +22,11 @@ heroContent =
     div [ class "hero-content" ]
         [ div [ class "eyebrow" ] [ text "VIAJES QUE DEJAN HUELLA" ]
         , h1 []
-            [ span [ class "violeta" ] [ text "VIAJÁ" ]
+            [ span [ class "violeta" ] [ text "VIAJÁ." ]
             , lineBreak
-            , span [ class "naranja" ] [ text "EXPLORÁ" ]
+            , span [ class "naranja" ] [ text "EXPLORÁ." ]
             , lineBreak
-            , span [ class "rojo" ] [ text "VIVí" ]
+            , span [ class "rojo" ] [ text "VIVÍ." ]
             ]
         , p [ class "hero-description" ] [ text "Descubrí destinos increíbles, viví nuevas experiencias y dejá que nosotros nos ocupemos del resto." ]
         , a [ href destinosId, class "btn-primary" ] [ text "EXPLORAR DESTINOS →" ]

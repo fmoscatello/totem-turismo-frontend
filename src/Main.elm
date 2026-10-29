@@ -51,7 +51,8 @@ view model =
         , header
         , hero
         , beneficios
-        , UI.Destino.view model.destinos
+
+        -- , UI.Destino.view model.destinos
         , UI.Oferta.view model.ofertas
         , cta
         , footer

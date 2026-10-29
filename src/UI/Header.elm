@@ -1,5 +1,8 @@
 module UI.Header exposing (header)
 
+-- import UI.Destino exposing (destinosId)
+
+import Env exposing (whatsappHref)
 import Html exposing (Html, a, nav, span, text)
 import Html.Attributes exposing (class, href)
 import List exposing (map)
@@ -7,7 +10,7 @@ import String exposing (toUpper)
 import Svg exposing (path, svg)
 import Svg.Attributes exposing (clipRule, d, fill, fillRule, style, viewBox)
 import UI.Common exposing (logo)
-import UI.Destino exposing (destinosId)
+import UI.Contacto exposing (contactoId)
 import UI.Oferta exposing (ofertasId)
 
 
@@ -27,18 +30,20 @@ menu =
 
 items : List MenuItem
 items =
-    [ MenuItem "INICIO" "#" ""
-    , MenuItem "DESTINOS" destinosId ""
-    , MenuItem "PAQUETES" ofertasId ""
-    , MenuItem "SERVICIOS" "#" ""
-    , MenuItem "NOSOTROS" "#" ""
-    , MenuItem "CONTACTO" "#" ""
+    [ -- MenuItem "INICIO" "#" ""
+      -- , MenuItem "DESTINOS" destinosId ""
+      -- ,
+      MenuItem "PAQUETES" ("#" ++ ofertasId) ""
+
+    -- , MenuItem "SERVICIOS" "#" ""
+    -- , MenuItem "NOSOTROS" "#" ""
+    , MenuItem "CONTACTO" ("#" ++ contactoId) ""
     ]
 
 
 whatsappButton : Html msg
 whatsappButton =
-    a [ class "btn-whatsapp", href "#" ]
+    a [ class "btn-whatsapp", href whatsappHref ]
         [ span [ class "btn-whatsapp-icon" ] [ whatsappIcon ]
         , text <| toUpper "Escribinos"
         ]

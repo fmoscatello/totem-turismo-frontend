@@ -208,6 +208,8 @@ Formas decorativas
   width: 46%;
   position: relative;
   z-index: 5;
+  display: flex;
+  flex-direction: column;
 }
 
 .eyebrow {
@@ -257,6 +259,7 @@ Formas decorativas
   font-size: 13px;
   font-weight: 800;
   transition: 0.3s;
+  place-self: center;
 }
 
 .btn-primary:hover {
@@ -318,10 +321,10 @@ Formas decorativas
 ===================================================== */
 
 .benefits {
-  position: relative;
+  position: absolute;
   z-index: 10;
-  margin: -55px auto 80px;
-  width: 88%;
+  translate: 0 -50%;
+  width: 100%;
   background: white;
   border-radius: 25px;
   padding: 25px;
@@ -487,9 +490,10 @@ Formas decorativas
 
 .offers {
   background: var(--violeta);
-  padding: 80px 6% 100px;
+  padding: 100px 6% 100px;
   position: relative;
   overflow: hidden;
+  scroll-margin-top: -60px;
 }
 
 .offers::before {
@@ -576,7 +580,7 @@ Formas decorativas
 
 .offer-bottom {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   margin-top: 10px;
 }
@@ -585,6 +589,9 @@ Formas decorativas
   color: var(--rojo);
   font-size: 21px;
   font-weight: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .price span {
@@ -652,6 +659,12 @@ Formas decorativas
   color: var(--violeta);
 }
 
+.cta-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
 
 /* =====================================================
    FOOTER
@@ -681,6 +694,14 @@ footer {
   color: var(--naranja);
   font-size: 11px;
   letter-spacing: 2px;
+}
+
+.footer-column {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-evenly;
 }
 
 .footer-column h4 {
@@ -741,6 +762,10 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .offers {
+    scroll-margin-top: -90px;
+  }
+
   .offer-grid {
     grid-template-columns: 1fr;
   }
@@ -770,7 +795,6 @@ footer {
   }
 
   .benefits {
-    width: 90%;
     grid-template-columns: 1fr;
   }
 
@@ -786,6 +810,11 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .offers {
+    padding: 180px 6% 100px;
+    scroll-margin-top: -150px;
+  }
+
   .destination {
     height: 250px;
   }
@@ -795,6 +824,8 @@ footer {
   }
 
   .cta {
+    display: flex;
+    align-items: center;
     width: 90%;
     padding: 40px 30px;
   }
@@ -803,14 +834,18 @@ footer {
     font-size: 35px;
   }
 
+  .cta-buttons {
+    flex-direction: column;
+    gap: 20px;
+  }
+
   .footer-top {
     flex-direction: column;
     align-items: center;
   }
 
   .footer-column {
-    display: flex;
     flex-direction: column;
-    align-items: center;
+    gap: 0;
   }
 }

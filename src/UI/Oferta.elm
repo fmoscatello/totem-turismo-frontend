@@ -58,7 +58,8 @@ showOferta oferta =
                             , span []
                                 [ text <| toUpper oferta.base ]
                             ]
-                        , a [ class "offer-btn", href oferta.link ] [ text "→" ]
+
+                        -- , a [ class "offer-btn", href oferta.link ] [ text "→" ]
                         ]
                     ]
                 ]

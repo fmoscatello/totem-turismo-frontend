@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-display: swap;
+  src: url(./assets/fonts/montserrat.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Minnie';
+  font-style: normal;
+  font-display: swap;
+  src: url(./assets/fonts/minnie.woff2) format('woff2');
+  unicode-range: U+0, U+D, U+20-5A, U+60-7A;
+}

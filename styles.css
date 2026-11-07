@@ -98,6 +98,7 @@ Después podemos reemplazarlo por el logo real de Totem.
 }
 
 .logo-text {
+  font-family: 'Minnie', 'Montserrat';
   font-weight: 900;
   font-size: 22px;
   line-height: 0.9;

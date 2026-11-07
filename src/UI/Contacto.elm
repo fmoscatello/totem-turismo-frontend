@@ -1,6 +1,6 @@
 module UI.Contacto exposing (contactoId, cta)
 
-import Env exposing (emailHref, instagramHref, whatsappHref)
+import Env exposing ({- emailHref, -} instagramHref, whatsappHref)
 import Html exposing (Html, div, h2, p, section, text)
 import Html.Attributes exposing (class, id)
 import UI.Common exposing (simpleNavButton)
@@ -21,6 +21,7 @@ cta =
         , div [ class "cta-buttons" ]
             [ simpleNavButton "Whatsapp" whatsappHref [ class "btn-primary" ]
             , simpleNavButton "Instagram" instagramHref [ class "btn-primary" ]
-            , simpleNavButton "Email" emailHref [ class "btn-primary" ]
+
+            -- , simpleNavButton "Email" emailHref [ class "btn-primary" ]
             ]
         ]

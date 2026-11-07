@@ -1,13 +1,13 @@
 module UI.Common exposing (imagen, lineBreak, logo, simpleNavButton)
 
 import Html exposing (Attribute, Html, a, br, div, img, span, text)
-import Html.Attributes exposing (alt, class, href, src)
+import Html.Attributes exposing (alt, class, height, href, src, width)
 
 
 logo : List (Attribute msg) -> Html msg
 logo attrs =
     a (class "logo" :: attrs)
-        [ div [ class "logo-icon" ] []
+        [ imagen "assets/logo.png" "Logo" [ class "logo-icon" ]
         , div [ class "logo-text" ]
             [ text "TOTEM"
             , span [] [ text "VIAJES Y TURISMO" ]

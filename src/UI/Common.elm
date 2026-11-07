@@ -1,7 +1,7 @@
 module UI.Common exposing (imagen, lineBreak, logo, simpleNavButton)
 
 import Html exposing (Attribute, Html, a, br, div, img, span, text)
-import Html.Attributes exposing (alt, class, height, href, src, width)
+import Html.Attributes exposing (alt, class, href, src)
 
 
 logo : List (Attribute msg) -> Html msg

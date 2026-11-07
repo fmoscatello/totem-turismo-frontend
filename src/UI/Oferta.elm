@@ -1,7 +1,7 @@
 module UI.Oferta exposing (Model, init, ofertasId, view)
 
-import Html exposing (Html, a, article, div, h2, h3, p, section, small, span, text)
-import Html.Attributes exposing (class, href, id)
+import Html exposing (Html, article, div, h2, h3, p, section, small, span, text)
+import Html.Attributes exposing (class, id)
 import List exposing (map)
 import Models.Oferta exposing (Oferta, ofertas)
 import String exposing (join, toUpper)

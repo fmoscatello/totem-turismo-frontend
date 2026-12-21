@@ -15,7 +15,7 @@ type alias Oferta =
 ofertas : List Oferta
 ofertas =
     -- [ norteArgentino, buenosAires, villaDeMerlo ]
-    [ bombasYBombinhas, torres, canasvieiras, camboriu, laguna ]
+    [ bombasYBombinhas, torres, canasvieiras, camboriu, laguna, villaCarlosPaz, marDelPlata ]
 
 
 bombasYBombinhas : Oferta
@@ -41,6 +41,20 @@ camboriu =
 laguna : Oferta
 laguna =
     { imagen = "assets/img/laguna.jpg", nombre = "Laguna ", duracion = "7 noches de alojamiento con media pensión", tags = [ "Salida en Bus", "Servicio de Abordo", "Coordinador" ], precio = "U$D 510 ", base = "Asistencia medica incluida", link = "#" }
+
+
+villaCarlosPaz : Oferta
+villaCarlosPaz =
+    { imagen = "assets/img/villa-carlos-paz.jpeg", nombre = "Villa Carlos Paz", duracion = "5 noches Con media persión", tags = [ "Salida en Bus", "Hoteles 2, 3 y 4 ★", "Coordinador en viaje" ], precio = "$349.999", base = "Base doble", link = "#" }
+
+
+marDelPlata : Oferta
+marDelPlata =
+    { imagen = "assets/img/mar-del-plata.jpeg", nombre = "Mar del plata", duracion = "Salidas de 3, 5 y 7 noches", tags = [ "Salida en Bus", "Hoteles 2, 3 y 4 ★", "Coordinador en viaje" ], precio = "$449.999", base = "Base doble", link = "#" }
+
+
+
+-- TODO No se están usando
 
 
 norteArgentino : Oferta

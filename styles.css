@@ -289,7 +289,6 @@ Formas decorativas
   position: absolute;
   width: 350px;
   height: 200px;
-  left: 44%;
   top: 100px;
   border-top: 3px dashed var(--violeta);
   border-radius: 50%;
@@ -300,9 +299,9 @@ Formas decorativas
 .plane {
   position: absolute;
   right: -8px;
-  top: -17px;
+  top: 64px;
   font-size: 28px;
-  transform: rotate(20deg);
+  transform: rotate(75deg);
 }
 
 
